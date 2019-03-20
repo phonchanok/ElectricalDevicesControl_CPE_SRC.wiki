@@ -105,9 +105,7 @@ o รองรับเครือข่าย IPv4, IPv6, SSL, TCP / UDP / HTT
 
 หมายเลข 1 หลอด LED ขา GPIO16 
 
-
 หมายเลข 2 โมดูล ESP-WROOM-32 (2.4 GHz Wi-Fi and Bluetooth Combo SoC) 
-
 
 หมายเลข 3 สวิตช์ RESET  
 
@@ -122,3 +120,7 @@ o รองรับเครือข่าย IPv4, IPv6, SSL, TCP / UDP / HTT
 โมดูล ESP แรงดัน 3.3 โวลต์) ปกติให้ Jump ระหว่าง VREG กับ VESP และจ่ายไฟเลี้ยงผ่าน Micro USB 
 
 หมายเลข 8 พอร์ต Micro USB ส าหรับจ่ายไฟเข้า VREG และต่อคอมพิวเตอร์เพื่อโปรแกรมตัวบอร์ด
+
+![](https://img.live/images/2019/03/20/2.png)
+![](https://img.live/images/2019/03/20/38e76e.png)
+![](https://img.live/images/2019/03/20/4de9c2.png)
