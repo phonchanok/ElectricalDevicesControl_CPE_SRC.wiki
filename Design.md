@@ -80,3 +80,7 @@
 4.จากนั้นจะมีหน้าต่างขึ้นมา ทำการใส่ ONTOGGLEON ACTION และ ONTOGGLEOFF ACTION 
 ![](https://sv1.picz.in.th/images/2019/04/17/tMPiGE.png)
 จากนั้นกด SAVE
+
+5.เขียนโปรแกรมในการเปิดปิดไฟ โดยใช้ Arduino แล้วใส่ APP ID,KEY และ SECRET ที่ได้จาก NETPIE พร้อมทั้งใส่ ssid และ password ที่ใช้ในการเชื่อมต่อ เพื่อให้สามารถเชื่อมต่อกันได้ แล้วสามารถทำการเปิด-ปิดไฟได้
+![](https://sv1.picz.in.th/images/2019/04/17/tMPIwl.png)
+![](https://sv1.picz.in.th/images/2019/04/17/tMsWJv.png)
