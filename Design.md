@@ -16,5 +16,5 @@
 การติดตั้ง ESP32
 1.เปิดโปรแกรม Aduino
 2.เลือก File -> Preference
-https://img.live/image/7DGNBl
+https://img.live/images/2019/04/16/esp32.png
 3.จากนั้นจะได้หน้าต่างแบบนี้ขึ้นมา
