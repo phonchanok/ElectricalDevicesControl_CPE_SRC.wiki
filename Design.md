@@ -65,3 +65,18 @@
 ![](https://sv1.picz.in.th/images/2019/04/17/tMb3Ua.png)
 
 4.ทำการ upload เมื่อขึ้น done แสดงว่าทำการ upload เสร็จสิ้นแล้ว
+
+การเชื่อมต่ออุปกรณ์ ESp32 กับ NETPIE
+
+1.เข้า NETPIE ทำการ login
+![](https://sv1.picz.in.th/images/2019/04/17/tMl2Z2.png)
+
+2.เลือก RESOURCES -> FREEBOARDS
+![](https://sv1.picz.in.th/images/2019/04/17/tMofvV.png)
+
+3.กด ADD PANE -> เลือก toggle -> กด OK
+![](https://sv1.picz.in.th/images/2019/04/17/tMAB4Q.png)
+
+4.จากนั้นจะมีหน้าต่างขึ้นมา ทำการใส่ ONTOGGLEON ACTION และ ONTOGGLEOFF ACTION 
+![](https://sv1.picz.in.th/images/2019/04/17/tMPiGE.png)
+จากนั้นกด SAVE
