@@ -14,19 +14,28 @@
 
 5.ปุ่ม แสดงสถานะ
 
+
 การ Burn โปรแกรมลงบอร์ด Aduino
+
  เราจะต้องทำการ Burn โปรแกรมลงบอร์ด Aduino ก่อน จึงจะสามารถใช้งานได้ โดยมีวิธีการดังนี้
+
 1.เริ่มต้นด้วยกันเชื่อมต่ออุปกรณ์(บอร์ด Aduino)กับคอมพิวเตอร์
+
 2.เลือก Tools -> Port -> เลือก Port ที่เราใช้เชื่อมกับคอมพิวเตอร์
+
 3.ทำการ upload เมื่อขึ้น done แสดงว่าบอร์ดของเรานั้นสามารถใช้ได้
 
 การติดตั้ง ESP32
+
 1.เปิดโปรแกรม Aduino
+
 2.เลือก File -> Preference
 ![](https://img.live/images/2019/04/16/esp32.png)
+
 3.จากนั้นจะได้หน้าต่างแบบนี้ขึ้นมา
 ![](https://img.live/images/2019/04/16/esp321.png)
 ในช่อง Additional Borads Manager URLs: ให้ใส่ https://dl.espressif.com/dl/package_esp32_index.json ลงในช่อง แล้วกดปุ่ม OK
+
 4.จากนั้นให้ท่านกดปุ่ม Tools -> Board: “…” -> Boards Manager
 ![](https://img.live/images/2019/04/16/121.png)
 เลือก ThaiEasyElec's ESPino32
