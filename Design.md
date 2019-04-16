@@ -1,4 +1,4 @@
-การออกแบบ
+**การออกแบบ**
 
 1.การออกแบบหน้า Interface
 
@@ -18,7 +18,7 @@
 
 
 
-การเชื่อมต่ออุปกรณ์กับโปรแกรม Arduino
+**การเชื่อมต่ออุปกรณ์กับโปรแกรม Arduino**
 
  เราจะต้องทำการเชื่อมต่ออุปกรณ์ก่อน จึงจะสามารถใช้งานได้ โดยมีวิธีการดังนี้
 
@@ -30,9 +30,10 @@
 
 
 
-การติดตั้ง ESP32
+**การติดตั้ง ESP32**
 
 1.เปิดโปรแกรม Arduino
+
 ![](https://sv1.picz.in.th/images/2019/04/17/tMEKYz.png)
 
 2.เลือก File -> Preference
@@ -55,7 +56,7 @@
 
 
 
-การติดตั้ง Microgear
+**การติดตั้ง Microgear**
 
 1.Download Microgear จาก Github
 ![](https://sv1.picz.in.th/images/2019/04/17/tME6Xg.png)
@@ -69,7 +70,7 @@
 
 4.ทำการ upload เมื่อขึ้น done แสดงว่าทำการ upload เสร็จสิ้นแล้ว
 
-การเชื่อมต่ออุปกรณ์ ESp32 กับ NETPIE
+**การเชื่อมต่ออุปกรณ์ ESp32 กับ NETPIE**
 
 1.เข้า NETPIE ทำการ login
 ![](https://sv1.picz.in.th/images/2019/04/17/tMl2Z2.png)
