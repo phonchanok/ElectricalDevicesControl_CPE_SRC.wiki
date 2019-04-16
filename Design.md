@@ -16,7 +16,7 @@
 การติดตั้ง ESP32
 1.เปิดโปรแกรม Aduino
 2.เลือก File -> Preference
-https://img.live/images/2019/04/16/esp32.png
+https://img.live/image/7DGNBl
 3.จากนั้นจะได้หน้าต่างแบบนี้ขึ้นมา
 https://img.live/images/2019/04/16/esp321.png
 ในช่อง Additional Borads Manager URLs: ให้ใส่ https://dl.espressif.com/dl/package_esp32_index.json ลงในช่อง แล้วกดปุ่ม OK
