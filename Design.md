@@ -16,10 +16,10 @@
 การติดตั้ง ESP32
 1.เปิดโปรแกรม Aduino
 2.เลือก File -> Preference
-https://img.live/image/7DGNBl
+![](https://img.live/images/2019/04/16/esp32.png)
 3.จากนั้นจะได้หน้าต่างแบบนี้ขึ้นมา
-https://img.live/images/2019/04/16/esp321.png
+![](https://img.live/images/2019/04/16/esp321.png)
 ในช่อง Additional Borads Manager URLs: ให้ใส่ https://dl.espressif.com/dl/package_esp32_index.json ลงในช่อง แล้วกดปุ่ม OK
 4.จากนั้นให้ท่านกดปุ่ม Tools -> Board: “…” -> Boards Manager
-https://img.live/images/2019/04/16/121.png
+![](https://img.live/images/2019/04/16/121.png)
 เลือก ThaiEasyElec's ESPino32
