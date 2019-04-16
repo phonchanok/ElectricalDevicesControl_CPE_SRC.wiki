@@ -62,6 +62,6 @@
 
 3.เข้าโปรแกรม Arduino
 เลือก File -> Examples -> เลือก Microgear ที่เราทำการติดตั้งไว้ 
-![](https://www.picz.in.th/image/tMb3Ua)
+![](https://sv1.picz.in.th/images/2019/04/17/tMb3Ua.png)
 
 4.ทำการ upload เมื่อขึ้น done แสดงว่าทำการ upload เสร็จสิ้นแล้ว
