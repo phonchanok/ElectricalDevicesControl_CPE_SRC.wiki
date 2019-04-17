@@ -45,7 +45,7 @@
 ในช่อง Additional Borads Manager URLs: ให้ใส่ https://dl.espressif.com/dl/package_esp32_index.json ลงในช่อง แล้วกดปุ่ม OK
 
 4.จากนั้นให้กดปุ่ม Tools -> Board: “…” -> Boards Manager
-![](https://img.live/images/2019/04/16/121.png)
+![](https://sv1.picz.in.th/images/2019/04/17/wWxN8v.png)
 
 5.พอหน้าต่างเด้งขึ้นมา รอให้แทปด้านล่าง Update หรือ Download ให้เสร็จก่อน จากนั้นพิมพ์ตรงช่องค้นหาว่า “esp32” แล้วทำการกด install
 ![](https://sv1.picz.in.th/images/2019/04/17/tMEcuR.png)
