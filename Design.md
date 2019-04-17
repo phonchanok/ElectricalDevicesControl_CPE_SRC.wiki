@@ -51,6 +51,7 @@
 ![](https://sv1.picz.in.th/images/2019/04/17/tMEcuR.png)
 
 6.วิธีการตรวจสอบว่า ESP32 ติดตั้งเรียบร้อยแล้วให้ไปที่ Tools -> Borads : “…” -> เลือก ThaiEasyElec's ESPino32
+![](https://sv1.picz.in.th/images/2019/04/17/wWxtln.png)
 
 7.จากนั้นเลือก Port แล้วทำการ upload เมื่อขึ้น done แสดงว่าทำการ upload เสร็จสิ้นแล้ว
 
