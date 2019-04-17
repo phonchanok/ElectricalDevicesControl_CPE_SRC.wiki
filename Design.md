@@ -77,7 +77,7 @@
 ![](https://sv1.picz.in.th/images/2019/04/17/tMl2Z2.png)
 
 2.เลือก RESOURCES -> FREEBOARDS
-![](https://sv1.picz.in.th/images/2019/04/17/tMofvV.png)
+![](https://sv1.picz.in.th/images/2019/04/17/wWxwGg.png)
 
 3.กด ADD PANE -> เลือก toggle -> กด OK
 ![](https://sv1.picz.in.th/images/2019/04/17/tMAB4Q.png)
