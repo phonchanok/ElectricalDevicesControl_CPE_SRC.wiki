@@ -23,3 +23,9 @@ microgear.subscribe(topic); การ Subscribe ในการทำงาน m
 2.4 เมื่อมี microgear ใน appid เดียวกัน online เข้ามาเชื่อมต่อ netpie
 
 ![](https://sv1.picz.in.th/images/2019/04/27/wkbd4a.png)
+2.5 เกิดขึ้นเมื่อมี microgear ใน appid เดียวกัน offline หายไป
+![](https://sv1.picz.in.th/images/2019/04/27/wkbf9Z.png)
+2.6 เกิดขึ้นเมื่อมี error ขึ้นภายใน microgear
+![](https://sv1.picz.in.th/images/2019/04/27/wkbtrl.png)
+2.7 เกิดขึ้นเมื่อมี info ขึ้นภายใน microgear
+![](https://sv1.picz.in.th/images/2019/04/27/wkbjsy.png)
