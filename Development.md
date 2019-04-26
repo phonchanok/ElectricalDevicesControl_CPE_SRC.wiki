@@ -12,17 +12,14 @@
 arguments
 
 microgear.subscribe(topic); การ Subscribe ในการทำงาน microgear อาจจะมีความสนใจ topic ใดเป็นการเฉพาะ เราสามารถใช้ฟังก์ชั่น subscribe() ในการบอกรับ message ของ topic นั้นได้ และหาก topic นั้นเคยมีการ retain ข้อความไว้ microgear จะได้รับข้อความนั้นทุกครั้งที่ subscribe topic
-
 ![](https://sv1.picz.in.th/images/2019/04/27/wkOePD.png)
 
 
 2.3 เมื่อมี message เข้ามา จะเกิด event นี้ขึ้น พร้อมกับส่งผ่านข้อมูลเกี่ยวกับ message นั้นมาทาง argument ของ callback function
 
-
 ![](https://sv1.picz.in.th/images/2019/04/27/wkOmm9.png)
 
 
 2.4 เมื่อมี microgear ใน appid เดียวกัน online เข้ามาเชื่อมต่อ netpie
-
 
 ![](https://sv1.picz.in.th/images/2019/04/27/wkbd4a.png)
