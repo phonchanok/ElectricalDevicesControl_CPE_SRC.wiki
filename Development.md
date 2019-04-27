@@ -3,6 +3,7 @@
 ![](https://sv1.picz.in.th/images/2019/04/27/wkORzq.png)
 
 2.Code
+
 2.1การกำหนดตัวแปร และใส่ข้อมูลต่างๆที่ทำการเชื่อมต่อกับ netpie
 ![](https://sv1.picz.in.th/images/2019/04/27/wkOAze.png)
 2.2 microgear.connect(appid, key, secret); การ Connect สำหรับเริ่มต้นการทำงาน microgear จะต้องทำการเชื่อมต่อไปที่ NETPIE
