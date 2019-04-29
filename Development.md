@@ -47,9 +47,15 @@ Microgear.chat เป็นการส่งค่าขึ้นไปบน N
 **Integration3**
 
 1.ทำการปิดเปิดไฟโดยสั่งการจากNet pieได้
+
 ![](https://sv1.picz.in.th/images/2019/04/30/wTrSUz.png)
+
 จากรูป ทำการสร้างปุ่ม toggle บน freeboard
+
 ![](https://sv1.picz.in.th/images/2019/04/30/wTrYr8.png)
-ทำการ
+
+ทำการเพิ่ม toggle state ใส่ ONTOGGLEON ACTION และ ONTOGGLEOFF ACTION
+
 **Integration4**
+
 1.ทำการปิดเปิดไฟโดยผ่านมือถือได้
