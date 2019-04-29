@@ -28,7 +28,7 @@ Microgear.chat เป็นการส่งค่าขึ้นไปบน N
 
 1.ทำการปิดเปิดไฟผ่านESP32ได้
 
-![](https://sv1.picz.in.th/images/2019/04/30/wTnEd0.jpg)
+![](https://sv1.picz.in.th/images/2019/04/30/wTn6dE.jpg)
 
 อุปกรณ์ ESP32
 
@@ -41,7 +41,7 @@ Microgear.chat เป็นการส่งค่าขึ้นไปบน N
 
 เมื่อทำการเปิดไฟผ่าน ESP 32
 
-![](https://sv1.picz.in.th/images/2019/04/30/wTnOKu.jpg)
+![](https://sv1.picz.in.th/images/2019/04/30/wTnCnv.jpg)
 
 
 **Integration3**
