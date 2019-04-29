@@ -17,7 +17,7 @@
 
 1.การสั่งปิดเปิดไฟโดยสามมารถส่งค่ามือถือขึ้นบนNet pie ได้ และทำการรับค่าจากNet pie ได้
 
-![](https://sv1.picz.in.th/images/2019/04/30/wT6hi0.png)
+![](https://sv1.picz.in.th/images/2019/04/30/wT6QIV.png)
 
 จากรูป เป็นการส่งค่าจากมือถือขึ้นไปบน Net pie โดยการกดปุ่ม togglebutton จากมือถือ
 
