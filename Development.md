@@ -61,3 +61,6 @@ Microgear.chat เป็นการส่งค่าขึ้นไปบน N
 1.ทำการปิดเปิดไฟโดยผ่านมือถือได้
 
 ![](https://sv1.picz.in.th/images/2019/04/30/wT6QIV.png)
+โดยทำการเชื่อมต่อกับอุปกรณ์ดังรูป
+
+![](https://sv1.picz.in.th/images/2019/04/30/wtZU0N.jpg)
