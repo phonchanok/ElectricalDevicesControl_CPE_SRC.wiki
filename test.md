@@ -4,4 +4,4 @@ https://www.youtube.com/watch?v=L5Qv13PK6Sk&feature=youtu.be&fbclid=IwAR2aaIZgPt
 
 การเปิด/ปิดพัดลมด้วย ESP32
 
-https://www.youtube.com/watchv=yWfqwTAyGrA&feature=youtu.be&fbclid=IwAR3mHcpufB4lDCqZUzSgbG0pW0u2ef00QqQk3QTwrCjLn_qdiKvVQuV39-U
+https://www.youtube.com/watch?v=yWfqwTAyGrA&feature=youtu.be&fbclid=IwAR3mHcpufB4lDCqZUzSgbG0pW0u2ef00QqQk3QTwrCjLn_qdiKvVQuV39-U
